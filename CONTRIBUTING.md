@@ -5,7 +5,7 @@ Thank you for considering contributing to **cabin-occupancy**!
 ## Development Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/dhruv-raval-official/cabin-occupancy.git
 cd cabin-occupancy
 python -m venv .venv
 # Linux/macOS: source .venv/bin/activate

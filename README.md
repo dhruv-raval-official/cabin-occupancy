@@ -57,7 +57,7 @@ cabin-occupancy/
 Requires **Python 3.11+**. No Docker needed for webcam-only testing.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/dhruv-raval-official/cabin-occupancy.git
 cd cabin-occupancy
 
 python -m venv .venv
