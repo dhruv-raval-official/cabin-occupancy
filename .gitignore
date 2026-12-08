@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local config (keep example configs tracked, ignore real CCTV URLs/credentials)
+config.yaml
+config.local.yaml
+.env
+
+# Sample videos and model weights (never commit large media or downloaded weights)
+sample_videos/*.mp4
+sample_videos/*.avi
+sample_videos/*.mkv
+sample_videos/*.mov
+*.pt
+*.onnx
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,22 @@
+services:
+  mediamtx:
+    image: bluenviron/mediamtx:latest
+    container_name: cabin-occupancy-mediamtx
+    ports:
+      - "8554:8554"
+    volumes:
+      - ./docker/mediamtx.yml:/mediamtx.yml:ro
+    restart: unless-stopped
+
+  rtsp-publisher:
+    image: alpine:3.20
+    container_name: cabin-occupancy-rtsp-publisher
+    depends_on:
+      - mediamtx
+    environment:
+      - RTSP_BASE=rtsp://mediamtx:8554
+    volumes:
+      - ./sample_videos:/sample_videos:ro
+      - ./scripts/push_rtsp.sh:/scripts/push_rtsp.sh:ro
+    entrypoint: ["/bin/sh", "-c", "apk add --no-cache ffmpeg >/dev/null && sh /scripts/push_rtsp.sh"]
+    restart: unless-stopped

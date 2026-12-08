@@ -1,0 +1,23 @@
+# Copy this file to config.yaml before running:
+#   cp config.example.yaml config.yaml   (Linux/macOS)
+#   Copy-Item config.example.yaml config.yaml  (Windows PowerShell)
+#
+# config.yaml is gitignored so real RTSP camera credentials are never committed.
+
+poll_interval_seconds: 15
+free_after_empty_checks: 2
+confidence_threshold: 0.5
+model_path: "yolov8n.pt"
+
+cabins:
+  - id: "cabin-webcam"
+    name: "Laptop Webcam (Test)"
+    source: 0
+
+  - id: "cabin-alpha"
+    name: "Cabin Alpha (Simulated Occupied)"
+    source: "rtsp://localhost:8554/cabin1"
+
+  - id: "cabin-beta"
+    name: "Cabin Beta (Simulated Empty)"
+    source: "rtsp://localhost:8554/cabin2"

@@ -1,0 +1,10 @@
+# Minimal 1-cabin config for quick laptop webcam testing (no Docker/MediaMTX needed).
+poll_interval_seconds: 5
+free_after_empty_checks: 2
+confidence_threshold: 0.5
+model_path: "yolov8n.pt"
+
+cabins:
+  - id: "cabin-webcam"
+    name: "Laptop Webcam"
+    source: 0

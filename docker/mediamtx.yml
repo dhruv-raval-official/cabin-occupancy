@@ -1,0 +1,7 @@
+# Minimal MediaMTX configuration for local RTSP camera simulation.
+logLevel: info
+rtspAddress: :8554
+protocols: [tcp, udp]
+
+paths:
+  all_others:
